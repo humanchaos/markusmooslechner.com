@@ -70,6 +70,9 @@ nav.top .cta:hover{background:#fff;color:#111}
 .tlist li{display:grid;grid-template-columns:1fr 1.4fr;gap:60px;padding:34px 0;border-bottom:1px solid var(--line)}
 .tlist h3,.m h3{font-weight:600;font-size:26px;letter-spacing:-.015em;line-height:1.2}
 .tlist p,.m p{color:var(--mute);max-width:56ch}
+.tlist dl{display:grid;grid-template-columns:auto 1fr;gap:8px 18px;margin-top:22px;max-width:56ch;font-size:15.5px}
+.tlist dt{color:var(--fg);font-weight:600}
+.tlist dd{color:var(--soft)}
 .talks .end{margin-top:44px;font-size:22px;font-weight:300;color:var(--soft);max-width:40ch}
 .stages{padding:120px 0 0}
 .stages .head{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-bottom:44px}
@@ -104,6 +107,7 @@ nav.top .cta:hover{background:#fff;color:#111}
 .book .mail{display:inline-block;margin-top:26px;font-size:clamp(24px,3.2vw,44px);font-weight:500;letter-spacing:-.02em;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.35);padding-bottom:6px;transition:border-color .2s}
 .book .mail:hover{border-color:#fff}
 .book p{color:var(--mute);margin:28px auto 0;max-width:46ch}
+.book p.base{margin-top:14px;font-size:15px}
 footer{border-top:1px solid var(--line);padding:34px 0;font-size:14px;color:#8a8d93}
 footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
 @media (max-width:860px){
@@ -123,6 +127,8 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
   .vid{max-width:280px}
   .vid.small{display:none}
   .tlist li,.m{grid-template-columns:1fr;gap:10px;padding:26px 0}
+  .tlist dl{grid-template-columns:1fr;gap:2px}
+  .tlist dd{margin-bottom:10px}
   .stages{padding-top:76px}
   .stages .head{flex-direction:column;align-items:flex-start;gap:12px;margin-bottom:28px}
   .wide img{aspect-ratio:4/3}
@@ -197,9 +203,9 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
 <section class="talks" id="talks"><div class="wrap">
   <h2>Things that are hard to care about in a world that plans in quarters.</h2>
   <ul class="tlist">
-    <li><h3>Ask the spacecraft</h3><p>How a spacecraft 400 million kilometres away learned to answer anyone's questions, and what it taught me about storytelling and AI.</p></li>
-    <li><h3>Making far away feel close</h3><p>A collider at CERN that would run until about 2100. An asteroid that probably won't hit us. Why we should bother, and how to make people care.</p></li>
-    <li><h3>Where it breaks</h3><p>What goes wrong when you build with AI, from a spacecraft voice to a film. Honest limits, from things I actually built.</p></li>
+    <li><h3>Ask the spacecraft</h3><div><p>How a spacecraft 400 million kilometres away learned to answer anyone's questions. Thousands of people have chatted with Hera, and so has an astronaut on the ISS. I'll show you how we built her, why I directed her like a film character and not like a chatbot, and what she refuses to say.</p><dl><dt>For</dt><dd>Tech and AI conferences, innovation days, anyone deciding what to do with AI next.</dd><dt>You leave with</dt><dd>The difference between an AI that answers and one people actually want to talk to. Spoiler: it's not the model, it's the story.</dd></dl></div></li>
+    <li><h3>Making far away feel close</h3><div><p>A collider at CERN that would run until about 2100. An asteroid that probably won't hit us. A spacecraft that needs years to get where it's going. We're pretty bad at caring about things like that, in a world that plans in quarters. I've spent the last years trying to change that, and I think I've learned a few things.</p><dl><dt>For</dt><dd>Leadership meetings, strategy offsites, science institutions, anyone who needs people to care about something long-term.</dd><dt>You leave with</dt><dd>A way to make a long-term project feel like it's happening right now.</dd></dl></div></li>
+    <li><h3>Where it breaks</h3><div><p>I use a lot of AI, and it breaks a lot. A stage voice that interrupts itself. Broadcasters who aren't sure they can trust the AI film we're developing. And the bigger question nobody likes to ask: who gets to decide what an AI says about the world? I'll talk about what went wrong in things I actually built, and what I'd do differently.</p><dl><dt>For</dt><dd>Media and creative industry, broadcasters, agencies, anyone who has to say yes or no to AI.</dd><dt>You leave with</dt><dd>An honest picture of where AI helps and where it doesn't, from someone who isn't selling it.</dd></dl></div></li>
   </ul>
   <p class="end">Step back far enough and everything changes. That's usually where my talks end up.</p>
 </div></section>
@@ -260,6 +266,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
   <h2>Want me on your stage?</h2>
   <a class="mail" href="mailto:talks@markusmooslechner.com?subject=Keynote%20request">talks@markusmooslechner.com</a>
   <p>Send me the date, the city, who's in the room and how long you'd like me to talk.</p>
+  <p class="base">Based in Vienna, on stage across Europe, and online. Keynotes in English and German. I also moderate panels and conferences.</p>
 </div></section>
 </main>
 
