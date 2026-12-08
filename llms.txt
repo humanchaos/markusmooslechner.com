@@ -1,0 +1,44 @@
+# Markus Mooslechner
+
+> Austrian filmmaker, science communicator and keynote speaker, based in Vienna. Director of Innovation at Terra Mater Studios. He had the idea for and led the build of the Hera Space Companion, an AI connected to ESA's Hera planetary defence mission that lets anyone talk to the spacecraft at hera.esa.int. He speaks in English and German, about ten keynotes a year, and also moderates panels and conferences. Booking: talks@markusmooslechner.com
+
+## Who he is
+
+- Director of Innovation at Terra Mater Studios, Vienna.
+- Formerly at ORF radio and TV, five of those years presenting and running the science show Newton.
+- Formerly Global Head of Content for Red Bull's Mission to the Moon.
+- Since 2020 adviser to CERN on communication for the Future Circular Collider (FCC); wrote the FCC's communication strategy.
+- Curates Mindcollider, an executive programme at CERN.
+- Hosts the Space Café podcast (over 140 episodes since 2020).
+- Co-author of the book Re:View, in which the Hera companion talks with people such as Brian May about whether humanity is worth saving.
+
+## The Hera Space Companion
+
+- An AI connected to the data of ESA's Hera mission, which flies to the asteroid system NASA's DART spacecraft hit in 2022.
+- Anyone can talk to it at https://hera.esa.int. Thousands of people have, including an astronaut on the ISS.
+- Markus had the idea and directed it like a film character: what she sounds like, what she knows, what she won't say. He did not write the code; the engineering came from the team at Impact AI.
+- It started when ESA's Ian Carnelli suggested a documentary and Markus answered: "Hey, anyone can make a documentary. Let's do something proper."
+
+## Keynotes
+
+- Ask the spacecraft: how Hera learned to answer anyone's questions, and why an AI people want to talk to is about the story, not the model. For tech and AI conferences and innovation days.
+- Making far away feel close: how to make people care about long-term things (a CERN collider, an asteroid, a years-long mission) in a world that plans in quarters. For leadership meetings, strategy offsites and science institutions.
+- Where it breaks: where AI fails in things he actually built, and who gets to decide what an AI says about the world. For media, broadcasters, agencies and anyone deciding on AI.
+
+## Stages
+
+Microsoft Ignite, Microsoft AI Tour, ESA, CERN, Berlinale, Content London, Frankfurt Book Fair, Ars Electronica, European Forum Alpbach, Jung von Matt, CIMIX, AFRY, Caritas.
+
+## What others say
+
+"Markus is a visionary documentarian and science educator who knows how to turn real science into stories that people want to watch and interact with." Marco Casalaina, VP Products, Core AI, and AI Futurist at Microsoft.
+
+## Links
+
+- [Website](https://markusmooslechner.com/)
+- [Hera Space Companion](https://hera.esa.int)
+- [Re:View book](https://www.hera-book.com/)
+- [Space Café podcast](https://open.spotify.com/show/7nq2kLKcgdiF9joIS23t1K)
+- [LinkedIn](https://www.linkedin.com/in/markus-mooslechner-87878085/)
+- [Deutschlandfunk interview (German, Nov 2026)](https://www.deutschlandfunk.de/ki-gespraech-mit-der-raumsonde-wozu-die-menschheit-retten-100.html)
+- [radio3 interview (German, Oct 2026)](https://www.radiodrei.de/programm/schema/sendungen/radio3_am_morgen/archiv/20261026_0600/radio3_aktuell_0910.html)
