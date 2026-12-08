@@ -23,7 +23,7 @@
 
 - Ask the spacecraft: how Hera learned to answer anyone's questions, and why an AI people want to talk to is about the story, not the model. For tech and AI conferences and innovation days.
 - Making far away feel close: how to make people care about long-term things (a CERN collider, an asteroid, a years-long mission) in a world that plans in quarters. For leadership meetings, strategy offsites and science institutions.
-- Where it breaks: where AI fails in things he actually built, and who gets to decide what an AI says about the world. For media, broadcasters, agencies and anyone deciding on AI.
+- No god in the machine: why we should not be afraid of AI. It is a unique chance to get better at what we do, and if we don't take it, AI will replace us. For media, broadcasters, agencies and anyone deciding on AI.
 
 ## Stages
 
