@@ -10,6 +10,7 @@
 - Since 2020 adviser to CERN on communication for the Future Circular Collider (FCC); wrote the FCC's communication strategy.
 - Curates Mindcollider, an executive programme at CERN.
 - Hosts the Space Café podcast (over 140 episodes since 2020).
+- Moderates panels and conferences. In May 2018 he moderated a panel on ethics and bias in AI at TU Wien (Vienna Deep Learning Meetup) with Moshe Vardi, Sarah Spiekermann-Hoff and Mark Coeckelbergh: https://www.youtube.com/watch?v=_zwBCDmlvv8&t=4212s
 - Co-author of the book Re:View, in which the Hera companion talks with people such as Brian May about whether humanity is worth saving.
 
 ## The Hera Space Companion
