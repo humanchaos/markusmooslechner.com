@@ -73,8 +73,10 @@ nav.top .cta:hover{background:#fff;color:#111}
 .tlist li{display:grid;grid-template-columns:1fr 1.4fr;gap:60px;padding:34px 0;border-bottom:1px solid var(--line)}
 .tlist h3,.m h3{font-weight:600;font-size:26px;letter-spacing:-.015em;line-height:1.2}
 .tlist p,.m p{color:var(--mute);max-width:56ch}
-.tlist dl{display:grid;grid-template-columns:auto 1fr;gap:8px 18px;margin-top:22px;max-width:56ch;font-size:15.5px}
-.tlist dt{color:var(--fg);font-weight:600}
+.tlist li>div{max-width:56ch}
+.tlist li>div p{max-width:none}
+.tlist dl{display:grid;grid-template-columns:132px 1fr;gap:12px 20px;margin-top:26px;padding-top:22px;border-top:1px solid var(--line);font-size:15.5px;line-height:1.55}
+.tlist dt{color:var(--mute);font-size:12.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding-top:3px}
 .tlist dd{color:var(--soft)}
 .talks .end{margin-top:44px;font-size:22px;font-weight:300;color:var(--soft);max-width:40ch}
 .stages{padding:120px 0 0}
@@ -130,7 +132,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
   .vids{grid-template-columns:minmax(0,280px)}
   .vid.small{display:none}
   .tlist li,.m{grid-template-columns:1fr;gap:10px;padding:26px 0}
-  .tlist dl{grid-template-columns:1fr;gap:2px}
+  .tlist dl{grid-template-columns:1fr;gap:4px}
   .tlist dd{margin-bottom:10px}
   .stages{padding-top:76px}
   .stages .head{flex-direction:column;align-items:flex-start;gap:12px;margin-bottom:28px}
