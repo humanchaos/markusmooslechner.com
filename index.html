@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Markus Mooslechner · Keynotes</title>
+<meta name="description" content="I made a spacecraft talk. Ask me why. Keynotes on big science, storytelling and AI, in English and German. Booking: talks@markusmooslechner.com">
+<meta property="og:title" content="Markus Mooslechner · I made a spacecraft talk. Ask me why.">
+<meta property="og:description" content="Keynotes on big science, storytelling and AI.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://markusmooslechner.com/">
+<meta property="og:image" content="https://markusmooslechner.com/img/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Markus Mooslechner on stage at the Microsoft AI Tour">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://markusmooslechner.com/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="fonts/HankenGrotesk.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Hanken;src:url(fonts/HankenGrotesk.woff2) format('woff2');font-weight:100 900;font-display:swap}
+:root{--bg:#121315;--bg2:#1a1b1e;--fg:#f2f2f0;--soft:#d6d7d9;--mute:#a3a5aa;--line:#2c2e32;--max:1240px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--fg);font-family:Hanken,system-ui,sans-serif;font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img,video{display:block;max-width:100%}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 40px}
+h2{font-weight:600;font-size:clamp(32px,3.4vw,48px);line-height:1.08;letter-spacing:-.025em;text-wrap:balance}
+:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.btn{display:inline-block;background:#fff;color:#111;text-decoration:none;font-weight:600;padding:16px 28px;font-size:16px;line-height:1.2;transition:opacity .2s,background .2s,color .2s}
+.btn:hover{opacity:.88}
+.btn.ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.45)}
+.btn.ghost:hover{background:#fff;color:#111;opacity:1}
+nav.top{position:absolute;inset:0 0 auto;z-index:5}
+nav.top .wrap{display:flex;justify-content:space-between;align-items:center;height:84px}
+nav.top .name{font-weight:700;font-size:18px;letter-spacing:.01em;text-decoration:none}
+nav.top ul{list-style:none;display:flex;gap:34px;align-items:center;font-size:15px;color:var(--soft)}
+nav.top ul a{text-decoration:none}
+nav.top ul a:hover{color:#fff}
+nav.top .cta{border:1px solid rgba(255,255,255,.5);padding:10px 18px;color:#fff}
+nav.top .cta:hover{background:#fff;color:#111}
+.hero{position:relative;height:100vh;min-height:640px;max-height:940px;overflow:hidden}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 30%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(18,19,21,.92) 0%,rgba(18,19,21,.7) 38%,rgba(18,19,21,0) 70%),linear-gradient(0deg,rgba(18,19,21,.85),rgba(18,19,21,0) 35%),linear-gradient(180deg,rgba(18,19,21,.92) 0%,rgba(18,19,21,0) 24%)}
+.hero .wrap{position:relative;z-index:2;height:100%;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:96px}
+.hero h1{font-weight:600;font-size:clamp(48px,5.6vw,84px);line-height:1.02;letter-spacing:-.03em;max-width:11ch}
+.hero .why{font-weight:300;font-size:clamp(28px,2.6vw,40px);margin-top:10px;color:var(--soft)}
+.hero p{max-width:40ch;color:var(--mute);margin-top:26px;font-size:19px}
+.hero .btns{display:flex;gap:14px;margin-top:36px;flex-wrap:wrap}
+.hero .cap{position:absolute;z-index:2;right:40px;bottom:28px;font-size:13px;color:var(--mute)}
+.names{border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.names ul{list-style:none;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px 36px;padding:30px 0;font-size:14px;color:var(--mute);letter-spacing:.06em;text-transform:uppercase}
+.story{padding:130px 0}
+.story .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:90px;align-items:start}
+.story .q{margin-top:36px;font-size:25px;line-height:1.4;color:#e4e5e7;font-weight:300;max-width:34ch}
+.story .q span{display:block;font-size:15px;color:var(--mute);margin-top:12px;font-weight:400}
+.story .txt p{margin-top:22px;color:var(--mute);max-width:54ch}
+.story .txt p strong{color:var(--soft);font-weight:500}
+.vids{display:flex;gap:20px;align-items:flex-end;justify-content:flex-end}
+.vid{width:100%;max-width:330px}
+.vid video{width:100%;background:#000;aspect-ratio:9/16;object-fit:cover}
+.vid.small{max-width:190px}
+.vid span{display:block;margin-top:10px;font-size:14px;color:var(--mute)}
+.talks{padding:120px 0;background:var(--bg2)}
+.talks h2{max-width:20ch}
+.tlist{list-style:none;margin-top:56px;border-top:1px solid var(--line)}
+.tlist li{display:grid;grid-template-columns:1fr 1.4fr;gap:60px;padding:34px 0;border-bottom:1px solid var(--line)}
+.tlist h3,.m h3{font-weight:600;font-size:26px;letter-spacing:-.015em;line-height:1.2}
+.tlist p,.m p{color:var(--mute);max-width:56ch}
+.talks .end{margin-top:44px;font-size:22px;font-weight:300;color:var(--soft);max-width:40ch}
+.stages{padding:120px 0 0}
+.stages .head{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-bottom:44px}
+.stages .head p{color:var(--mute);max-width:34ch}
+.wide,.row3 figure{position:relative}
+.wide img{width:100%;aspect-ratio:21/9;object-fit:cover}
+.wide span,.row3 span{position:absolute;left:14px;bottom:12px;font-size:13px;color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.7)}
+.row3{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:16px}
+.row3 img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.more{padding:130px 0}
+.more h2{max-width:18ch}
+.mlist{margin-top:56px;border-top:1px solid var(--line)}
+.m{display:grid;grid-template-columns:1fr 1.4fr;gap:60px;padding:40px 0;border-bottom:1px solid var(--line)}
+.m .src{display:block;font-size:14px;color:var(--mute);margin-top:8px;font-weight:400;letter-spacing:0}
+.m .act{margin-top:22px}
+.m .cover{display:block;width:170px;margin-top:24px}
+.m .act .btn{padding:12px 20px;font-size:15px}
+.radio{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.radio div{background:var(--bg2);padding:18px 18px 14px}
+.radio b{display:block;font-weight:600;font-size:16px}
+.radio small{display:block;color:var(--mute);font-size:13.5px;margin-bottom:12px}
+.radio .lnk{display:inline-block;font-size:15px;font-weight:500;color:var(--fg);text-underline-offset:4px}
+.about{padding:130px 0;background:var(--bg2)}
+.about .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:90px;align-items:center}
+.about img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.about p{color:var(--mute);margin-top:22px;max-width:58ch}
+.about p a{color:var(--soft)}
+.try{border-bottom:1px solid var(--line)}
+.try .wrap{display:flex;justify-content:space-between;align-items:center;gap:40px;padding-top:80px;padding-bottom:80px}
+.try p{color:var(--mute);margin-top:12px}
+.book{padding:150px 0 140px;text-align:center}
+.book .mail{display:inline-block;margin-top:26px;font-size:clamp(24px,3.2vw,44px);font-weight:500;letter-spacing:-.02em;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.35);padding-bottom:6px;transition:border-color .2s}
+.book .mail:hover{border-color:#fff}
+.book p{color:var(--mute);margin:28px auto 0;max-width:46ch}
+footer{border-top:1px solid var(--line);padding:34px 0;font-size:14px;color:#8a8d93}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
+@media (max-width:860px){
+  body{font-size:17px}
+  .wrap{padding:0 20px}
+  nav.top ul li:not(:last-child){display:none}
+  .hero{height:92vh}
+  .hero>img{object-position:58% 20%}
+  .hero::after{background:linear-gradient(0deg,rgba(18,19,21,.96) 32%,rgba(18,19,21,.2) 75%),linear-gradient(180deg,rgba(18,19,21,.95) 0%,rgba(18,19,21,.6) 14%,rgba(18,19,21,0) 30%)}
+  .hero .wrap{padding-bottom:56px}
+  .hero h1{font-size:44px}
+  .hero .cap{display:none}
+  .names ul{justify-content:flex-start;gap:10px 22px;padding:22px 0;font-size:12.5px}
+  .story,.talks,.more,.about{padding:76px 0}
+  .story .wrap,.about .wrap{grid-template-columns:1fr;gap:44px}
+  .vids{justify-content:flex-start}
+  .vid{max-width:280px}
+  .vid.small{display:none}
+  .tlist li,.m{grid-template-columns:1fr;gap:10px;padding:26px 0}
+  .stages{padding-top:76px}
+  .stages .head{flex-direction:column;align-items:flex-start;gap:12px;margin-bottom:28px}
+  .wide img{aspect-ratio:4/3}
+  .row3{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;margin-right:-20px;padding-right:20px;scrollbar-width:none}
+  .row3::-webkit-scrollbar{display:none}
+  .row3 figure{flex:0 0 76%;scroll-snap-align:start}
+  .radio{grid-template-columns:1fr}
+  .m .cover{width:120px;margin-top:16px}
+  .about img{max-width:320px}
+  .try .wrap{flex-direction:column;align-items:flex-start;padding-top:60px;padding-bottom:60px}
+  .book{padding:100px 0}
+  .book .mail{font-size:22px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<nav class="top" aria-label="Main"><div class="wrap">
+  <a class="name" href="#">Markus Mooslechner</a>
+  <ul>
+    <li><a href="#talks">Talks</a></li>
+    <li><a href="#hera">Hera</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a class="cta" href="#book">Book a keynote</a></li>
+  </ul>
+</div></nav>
+
+<main>
+<header class="hero">
+  <img src="img/hero-stage.jpg" alt="Markus Mooslechner on stage at the Microsoft AI Tour" fetchpriority="high">
+  <div class="wrap">
+    <h1>I made a spacecraft talk.</h1>
+    <div class="why">Ask me why.</div>
+    <p>Keynotes on making big, far-away, long-term things feel close. In English and German.</p>
+    <div class="btns">
+      <a class="btn" href="mailto:talks@markusmooslechner.com?subject=Keynote%20request">Book a keynote</a>
+      <a class="btn ghost" href="#hera">Watch Hera live</a>
+    </div>
+  </div>
+  <div class="cap">Microsoft AI Tour</div>
+</header>
+
+<div class="names"><div class="wrap">
+  <ul aria-label="Stages and partners">
+    <li>Microsoft Ignite</li><li>Microsoft AI Tour</li><li>ESA</li><li>CERN</li><li>Berlinale</li><li>Content London</li><li>Frankfurt Book Fair</li><li>Ars Electronica</li><li>European Forum Alpbach</li><li>Jung von Matt</li><li>CIMIX</li><li>AFRY</li><li>Caritas</li>
+  </ul>
+</div></div>
+
+<section class="story" id="hera"><div class="wrap">
+  <div>
+    <h2>Hera is ESA's planetary defence mission. Anyone can ask her anything.</h2>
+    <p class="q">“Hey, anyone can make a documentary. Let's do something proper.”<span>Me, to Ian Carnelli at ESA, where Hera started</span></p>
+    <div class="txt">
+      <p>She is flying next to the asteroid NASA hit on purpose in 2022. At hera.esa.int you can talk to her. Thousands of people have, and so has an astronaut on the ISS.</p>
+      <p><strong>I coded none of it.</strong> I had the idea and led the build, the way you direct a film: what she sounds like, what she knows, what she won't say. The engineering came from the team at Impact AI.</p>
+      <p>I use a lot of AI to do this kind of thing. I'm not a blind fan, and I talk about where it breaks as much as where it works.</p>
+    </div>
+  </div>
+  <div class="vids">
+    <div class="vid small">
+      <video src="img/hera-talks-back.mp4" poster="img/hera-talks-back-poster.jpg" controls playsinline preload="none"></video>
+      <span>Getting ready for Microsoft Ignite</span>
+    </div>
+    <div class="vid">
+      <video src="img/hera-berlin-stage.mp4" poster="img/hera-berlin-stage-poster.jpg" controls playsinline preload="none"></video>
+      <span>Me and Hera live on stage at ESA's arrival event in Berlin, in front of the European space industry.</span>
+    </div>
+  </div>
+</div></section>
+
+<section class="talks" id="talks"><div class="wrap">
+  <h2>Things that are hard to care about in a world that plans in quarters.</h2>
+  <ul class="tlist">
+    <li><h3>Ask the spacecraft</h3><p>How a spacecraft 400 million kilometres away learned to answer anyone's questions, and what it taught me about storytelling and AI.</p></li>
+    <li><h3>Making far away feel close</h3><p>A collider at CERN that would run until about 2100. An asteroid that probably won't hit us. Why we should bother, and how to make people care.</p></li>
+    <li><h3>Where it breaks</h3><p>What goes wrong when you build with AI, from a spacecraft voice to a film. Honest limits, from things I actually built.</p></li>
+  </ul>
+  <p class="end">Step back far enough and everything changes. That's usually where my talks end up.</p>
+</div></section>
+
+<section class="stages"><div class="wrap">
+  <div class="head">
+    <h2>On stage</h2>
+    <p>Around ten keynotes a year, in English and German.</p>
+  </div>
+  <figure class="wide"><img src="img/esa-berlin-stage.jpg" alt="Markus on stage at ESA's event for Hera's arrival, Berlin" loading="lazy"><span>Hera's arrival event, ESA, Berlin</span></figure>
+  <div class="row3">
+    <figure><img src="img/stage-wide.jpg" alt="Markus on stage at the Microsoft AI Tour" loading="lazy"><span>Microsoft AI Tour</span></figure>
+    <figure><img src="img/panel-4gamechangers.jpg" alt="Markus on a panel at 4Gamechangers, Vienna" loading="lazy"><span>4Gamechangers, Vienna</span></figure>
+    <figure><img src="img/talk-vienna.jpg" alt="Markus hosting Austria's national reading day" loading="lazy"><span>Hosting Austria's national reading day</span></figure>
+    <figure><img src="img/esa-berlin-interview.jpg" alt="Markus giving a camera interview at ESA's Hera event in Berlin" loading="lazy"><span>Interview, ESA, Berlin</span></figure>
+  </div>
+</div></section>
+
+<section class="more"><div class="wrap">
+  <h2>Off stage, the same question.</h2>
+  <div class="mlist">
+    <div class="m">
+      <h3>Re:View<span class="src">Book, 400 pages, 2026</span><img class="cover" src="img/review-cover.jpg" alt="The Re:View book" loading="lazy"></h3>
+      <div><p>Hera interviews people on Earth, among them Brian May, Chris Hadfield and Rusty Schweickart, and asks whether humanity is worth saving.</p><div class="act"><a class="btn ghost" href="https://www.hera-book.com/" target="_blank" rel="noopener">See the book</a></div></div>
+    </div>
+    <div class="m">
+      <h3>Space Café<span class="src">My podcast, over 140 episodes since 2020</span></h3>
+      <div><p>Long conversations about space and what it does to us, with guests like Frank White, who coined the term Overview Effect, and ESA's Ian Carnelli.</p><div class="act"><a class="btn ghost" href="https://open.spotify.com/show/7nq2kLKcgdiF9joIS23t1K" target="_blank" rel="noopener">Listen on Spotify</a></div></div>
+    </div>
+    <div class="m">
+      <h3>On air<span class="src">Two recent radio conversations, in German</span></h3>
+      <div class="radio">
+        <div><b>KI-Gespräch mit der Raumsonde</b><small>Deutschlandfunk Corso · 9 Nov 2026 · 9 min</small><a class="lnk" href="https://www.deutschlandfunk.de/ki-gespraech-mit-der-raumsonde-wozu-die-menschheit-retten-100.html" target="_blank" rel="noopener">Listen at Deutschlandfunk</a></div>
+        <div><b>Interview about Hera</b><small>radio3 Berlin · Oct 2026 · 14 min</small><a class="lnk" href="https://www.radiodrei.de/programm/schema/sendungen/radio3_am_morgen/archiv/20261026_0600/radio3_aktuell_0910.html" target="_blank" rel="noopener">Listen at radio3</a></div>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section class="about" id="about"><div class="wrap">
+  <img src="img/portrait.jpg" alt="Portrait of Markus Mooslechner" loading="lazy">
+  <div>
+    <h2>Markus Mooslechner</h2>
+    <p>I'm Director of Innovation at Terra Mater Studios in Vienna. Before that I worked in ORF radio and TV, five of those years presenting and running the science show Newton, and I was Global Head of Content for Red Bull's Mission to the Moon.</p>
+    <p>Since 2020 I've advised CERN on communication for its next collider, the Future Circular Collider (FCC), and wrote the FCC's communication strategy. I curate Mindcollider at CERN, host the Space Café podcast, and co-authored <a href="https://www.hera-book.com/" target="_blank" rel="noopener">Re:View</a>.</p>
+  </div>
+</div></section>
+
+<section class="try"><div class="wrap">
+  <div>
+    <h2>Talk to Hera yourself.</h2>
+    <p>Ask her what she's doing right now, or why she flew all that way.</p>
+  </div>
+  <a class="btn" href="https://hera.esa.int" target="_blank" rel="noopener">Open hera.esa.int</a>
+</div></section>
+
+<section class="book" id="book"><div class="wrap">
+  <h2>Want me on your stage?</h2>
+  <a class="mail" href="mailto:talks@markusmooslechner.com?subject=Keynote%20request">talks@markusmooslechner.com</a>
+  <p>Send me the date, the city, who's in the room and how long you'd like me to talk.</p>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div>Markus Mooslechner, Vienna, Austria · talks@markusmooslechner.com</div>
+  <div><a href="https://www.linkedin.com/in/markus-mooslechner-87878085/" target="_blank" rel="noopener">LinkedIn</a> · <a href="impressum.html">Impressum</a> · No cookies, no tracking. · Some photos: Pavel Sepi</div>
+</div></footer>
+</body>
+</html>
