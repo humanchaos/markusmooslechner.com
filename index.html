@@ -34,7 +34,11 @@ h2{font-weight:600;font-size:clamp(32px,3.4vw,48px);line-height:1.08;letter-spac
 .btn:hover{opacity:.88}
 .btn.ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.45)}
 .btn.ghost:hover{background:#fff;color:#111;opacity:1}
-nav.top{position:absolute;inset:0 0 auto;z-index:5}
+nav.top{position:fixed;inset:0 0 auto;z-index:20;transition:background .25s,border-color .25s}
+nav.top.solid{background:rgba(18,19,21,.92);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav.top .wrap{transition:height .25s}
+nav.top.solid .wrap{height:66px}
+section[id]{scroll-margin-top:66px}
 nav.top .wrap{display:flex;justify-content:space-between;align-items:center;height:84px}
 nav.top .name{font-weight:700;font-size:18px;letter-spacing:.01em;text-decoration:none}
 nav.top ul{list-style:none;display:flex;gap:34px;align-items:center;font-size:15px;color:var(--soft)}
@@ -52,7 +56,7 @@ nav.top .cta:hover{background:#fff;color:#111}
 .hero .btns{display:flex;gap:14px;margin-top:36px;flex-wrap:wrap}
 .hero .cap{position:absolute;z-index:2;right:40px;bottom:28px;font-size:13px;color:var(--mute)}
 .names{border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.names ul{list-style:none;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px 36px;padding:30px 0;font-size:14px;color:var(--mute);letter-spacing:.06em;text-transform:uppercase}
+.names ul{list-style:none;display:flex;justify-content:flex-start;flex-wrap:wrap;gap:14px 44px;padding:30px 0;font-size:14px;color:var(--mute);letter-spacing:.06em;text-transform:uppercase}
 .quote{padding:110px 0 0}
 .quote blockquote{max-width:900px}
 .quote p{font-size:clamp(24px,2.6vw,36px);line-height:1.35;font-weight:300;color:#e4e5e7;letter-spacing:-.01em}
@@ -79,7 +83,7 @@ nav.top .cta:hover{background:#fff;color:#111}
 .tlist dt{color:var(--mute);font-size:12.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding-top:3px}
 .tlist dd{color:var(--soft)}
 .talks .end{margin-top:44px;font-size:22px;font-weight:300;color:var(--soft);max-width:40ch}
-.stages{padding:120px 0 0}
+.stages{padding:10px 0 120px}
 .stages .head{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-bottom:44px}
 .stages .head p{color:var(--mute);max-width:34ch}
 .stages .watch{color:var(--fg);text-underline-offset:3px}
@@ -141,7 +145,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
   .tlist li,.m{grid-template-columns:1fr;gap:10px;padding:26px 0}
   .tlist dl{grid-template-columns:1fr;gap:4px}
   .tlist dd{margin-bottom:10px}
-  .stages{padding-top:76px}
+  .stages{padding:0 0 76px}
   .stages .head{flex-direction:column;align-items:flex-start;gap:12px;margin-bottom:28px}
   .wide img{aspect-ratio:4/3}
   .row3{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;margin-right:-20px;padding-right:20px;scrollbar-width:none}
@@ -322,8 +326,8 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
 <nav class="top" aria-label="Main"><div class="wrap">
   <a class="name" href="#">Markus Mooslechner</a>
   <ul>
-    <li><a href="#talks">Talks</a></li>
     <li><a href="#hera">Hera</a></li>
+    <li><a href="#talks">Talks</a></li>
     <li><a href="#about">About</a></li>
     <li><a class="cta" href="#book">Book a keynote</a></li>
   </ul>
@@ -379,16 +383,6 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
   </div>
 </div></section>
 
-<section class="talks" id="talks"><div class="wrap">
-  <h2>Things that are hard to care about in a world that plans in quarters.</h2>
-  <ul class="tlist">
-    <li><h3>Ask the spacecraft</h3><div><p>How a spacecraft 400 million kilometres away learned to answer anyone's questions. Thousands of people have chatted with Hera, and so has an astronaut on the ISS. I'll show you how we built her, why I directed her like a film character and not like a chatbot, and what she refuses to say.</p><dl><dt>For</dt><dd>Tech and AI conferences, innovation days, anyone deciding what to do with AI next.</dd><dt>You leave with</dt><dd>The difference between an AI that answers and one people actually want to talk to. Spoiler: it's not the model, it's the story.</dd></dl></div></li>
-    <li><h3>Making far away feel close</h3><div><p>A collider at CERN that would run until about 2100. An asteroid that probably won't hit us. A spacecraft that needs years to get where it's going. We're pretty bad at caring about things like that, in a world that plans in quarters. I've spent the last years trying to change that, and I think I've learned a few things.</p><dl><dt>For</dt><dd>Leadership meetings, strategy offsites, science institutions, anyone who needs people to care about something long-term.</dd><dt>You leave with</dt><dd>A way to make a long-term project feel like it's happening right now.</dd></dl></div></li>
-    <li><h3>Where it breaks</h3><div><p>I use a lot of AI, and it breaks a lot. A stage voice that interrupts itself. Broadcasters who aren't sure they can trust the AI film we're developing. And the bigger question nobody likes to ask: who gets to decide what an AI says about the world? I'll talk about what went wrong in things I actually built, and what I'd do differently.</p><dl><dt>For</dt><dd>Media and creative industry, broadcasters, agencies, anyone who has to say yes or no to AI.</dd><dt>You leave with</dt><dd>An honest picture of where AI helps and where it doesn't, from someone who isn't selling it.</dd></dl></div></li>
-  </ul>
-  <p class="end">Step back far enough and everything changes. That's usually where my talks end up.</p>
-</div></section>
-
 <section class="stages"><div class="wrap">
   <div class="head">
     <h2>On stage</h2>
@@ -402,6 +396,16 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
     <figure><img src="img/esa-berlin-interview.jpg" alt="Markus giving a camera interview at ESA's Hera event in Berlin" loading="lazy"><span>Interview, ESA, Berlin</span></figure>
   </div>
   <figure class="keynote"><video src="img/cimix-keynote.mp4" poster="img/cimix-keynote-poster.jpg" controls playsinline preload="none"></video><figcaption>Keynote at CIMIX, Vienna, January 2024. Nine months before Hera launched.</figcaption></figure>
+</div></section>
+
+<section class="talks" id="talks"><div class="wrap">
+  <h2>Things that are hard to care about in a world that plans in quarters.</h2>
+  <ul class="tlist">
+    <li><h3>Ask the spacecraft</h3><div><p>How a spacecraft 400 million kilometres away learned to answer anyone's questions. Thousands of people have chatted with Hera, and so has an astronaut on the ISS. I'll show you how we built her, why I directed her like a film character and not like a chatbot, and what she refuses to say.</p><dl><dt>For</dt><dd>Tech and AI conferences, innovation days, anyone deciding what to do with AI next.</dd><dt>You leave with</dt><dd>The difference between an AI that answers and one people actually want to talk to. Spoiler: it's not the model, it's the story.</dd></dl></div></li>
+    <li><h3>Making far away feel close</h3><div><p>A collider at CERN that would run until about 2100. An asteroid that probably won't hit us. A spacecraft that needs years to get where it's going. We're pretty bad at caring about things like that, in a world that plans in quarters. I've spent the last years trying to change that, and I think I've learned a few things.</p><dl><dt>For</dt><dd>Leadership meetings, strategy offsites, science institutions, anyone who needs people to care about something long-term.</dd><dt>You leave with</dt><dd>A way to make a long-term project feel like it's happening right now.</dd></dl></div></li>
+    <li><h3>Where it breaks</h3><div><p>I use a lot of AI, and it breaks a lot. A stage voice that interrupts itself. Broadcasters who aren't sure they can trust the AI film we're developing. And the bigger question nobody likes to ask: who gets to decide what an AI says about the world? I'll talk about what went wrong in things I actually built, and what I'd do differently.</p><dl><dt>For</dt><dd>Media and creative industry, broadcasters, agencies, anyone who has to say yes or no to AI.</dd><dt>You leave with</dt><dd>An honest picture of where AI helps and where it doesn't, from someone who isn't selling it.</dd></dl></div></li>
+  </ul>
+  <p class="end">Step back far enough and everything changes. That's usually where my talks end up.</p>
 </div></section>
 
 <section class="more"><div class="wrap">
@@ -457,5 +461,8 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
   <div>Markus Mooslechner, Vienna, Austria · talks@markusmooslechner.com</div>
   <div><a href="https://www.linkedin.com/in/markus-mooslechner-87878085/" target="_blank" rel="noopener">LinkedIn</a> · <a href="impressum.html">Impressum</a> · No cookies, no tracking. · Some photos: Pavel Sepi, Microsoft</div>
 </div></footer>
+<script>
+(()=>{const n=document.querySelector('nav.top');const f=()=>n.classList.toggle('solid',scrollY>40);f();addEventListener('scroll',f,{passive:true})})();
+</script>
 </body>
 </html>
