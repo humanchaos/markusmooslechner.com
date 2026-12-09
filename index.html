@@ -511,7 +511,13 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
 </script>
 <script>
 /* Visit stats: GoatCounter, no cookies, no personal data. Events below say what people do on the page. */
-window.goatcounter={no_onload:false};
+window.goatcounter={no_onload:true};
+/* Count the visit (with its ?ref= or utm_ tag), then clean the address bar so copied links stay untagged. */
+window.gcStart=()=>{if(window.gcStarted)return;window.gcStarted=1;
+  try{window.goatcounter&&window.goatcounter.count&&window.goatcounter.count()}catch(_){}
+  const u=new URL(location.href);let c=0;[...u.searchParams.keys()].forEach(k=>{if(k==='ref'||k.startsWith('utm_')){u.searchParams.delete(k);c=1}});
+  if(c)history.replaceState(history.state,'',u.pathname+(u.search||'')+u.hash)};
+setTimeout(()=>window.gcStart(),5000);
 (()=>{
   const ev=(name,title)=>{const go=()=>window.goatcounter&&window.goatcounter.count&&window.goatcounter.count({path:name,title:title||name,event:true});window.goatcounter&&window.goatcounter.count?go():addEventListener('load',go,{once:true})};
   const once=new Set();const evOnce=(k,t)=>{if(once.has(k))return;once.add(k);ev(k,t)};
@@ -531,6 +537,6 @@ window.goatcounter={no_onload:false};
   setTimeout(()=>{if(document.visibilityState==='visible')evOnce('engaged-60s','Stayed 60 seconds')},60000);
 })();
 </script>
-<script data-goatcounter="https://markusmooslechner.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script data-goatcounter="https://markusmooslechner.goatcounter.com/count" async src="https://gc.zgo.at/count.js" onload="gcStart()" onerror="gcStart()"></script>
 </body>
 </html>
