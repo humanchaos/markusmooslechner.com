@@ -67,6 +67,11 @@ nav.top .cta:hover{background:#fff;color:#111}
 .story .q span{display:block;font-size:15px;color:var(--mute);margin-top:12px;font-weight:400}
 .story .txt p{margin-top:22px;color:var(--mute);max-width:54ch}
 .story .txt p strong{color:var(--soft);font-weight:500}
+.story.cern{padding-top:0}
+.cmedia video{width:100%;aspect-ratio:16/9;display:block;background:#000}
+.cmedia .cap{display:block;margin-top:10px;font-size:14px;color:var(--mute)}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:22px}
+.pair img{width:100%;aspect-ratio:1/1;object-fit:cover;display:block}
 .vids{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
 .vid{width:100%;min-width:0}
 .vid video{width:100%;background:#000;aspect-ratio:9/16;object-fit:cover}
@@ -340,6 +345,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
   <a class="name" href="#">Markus Mooslechner</a>
   <ul>
     <li><a href="#hera">Hera</a></li>
+    <li><a href="#cern">CERN</a></li>
     <li><a href="#talks">Talks</a></li>
     <li><a href="#about">About</a></li>
     <li><a class="cta" href="#book">Book a keynote</a></li>
@@ -396,6 +402,27 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
   </div>
 </div></section>
 
+<section class="story cern" id="cern"><div class="wrap">
+  <div>
+    <h2>At CERN, they're building a machine for people who aren't born yet.</h2>
+    <p class="q">“Most of the people who'll work with this machine aren't even born yet. And still, it has to be managed right now.”<span>Me, on CERN's next collider</span></p>
+    <div class="txt">
+      <p>CERN asks some of the biggest questions we have. Where do we come from? What happened after the big bang? Maybe even before it? To find out, they build machines nobody can buy off the shelf, so they invent the technology first.</p>
+      <p>I've been working with CERN on its next collider, the FCC, since 2020, and I kept asking myself what their secret sauce is. There's some weird process going on there, and at the end of it you get Nobel prizes. And solutions.</p>
+      <p><strong>So we started Mindcollider.</strong> We bring people from companies and institutions to CERN and ESA to listen to the folks who work there, and take some of that thinking back home.</p>
+    </div>
+  </div>
+  <div class="cmedia">
+    <video src="img/mindcollider-cern.mp4" poster="img/mindcollider-cern-poster.jpg" controls playsinline preload="none"></video>
+    <span class="cap">Why we started Mindcollider, filmed at CERN. 90 seconds.</span>
+    <div class="pair">
+      <img src="img/mindcollider-cern-mic.jpg" alt="Markus speaking at Mindcollider, IdeaSquare, CERN" loading="lazy">
+      <img src="img/mindcollider-cern-jacket.jpg" alt="Markus at a Mindcollider session at CERN" loading="lazy">
+    </div>
+    <span class="cap">Mindcollider at IdeaSquare, CERN</span>
+  </div>
+</div></section>
+
 <section class="stages"><div class="wrap">
   <div class="head">
     <h2>On stage</h2>
@@ -418,7 +445,6 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
     <li><h3>Making far away feel close</h3><div><p>A collider at CERN that would run until about 2100. An asteroid that probably won't hit us. We're pretty bad at caring about things like that, and I've spent the last years trying to change it.</p><dl><dt>For</dt><dd>Leadership meetings, strategy offsites, science institutions.</dd><dt>You leave with</dt><dd>A way to make a long-term project feel like it's happening right now.</dd></dl></div></li>
     <li><h3>No god in the machine</h3><div><p>We like to imagine AI as a god in the machine, smarter than us and after our jobs. I don't think we should be afraid of it. It's a pretty unique chance to get better at what we do. And if we don't take it, then yes, AI will replace us.</p><dl><dt>For</dt><dd>Media, broadcasters, agencies, anyone who has to say yes or no to AI.</dd><dt>You leave with</dt><dd>Why the interesting part is people and AI together, from someone who uses it every day and isn't selling it.</dd></dl></div></li>
   </ul>
-  <figure class="keynote"><video src="img/mindcollider-cern.mp4" poster="img/mindcollider-cern-poster.jpg" controls playsinline preload="none"></video><figcaption>At CERN, on why we started Mindcollider. A machine that will run until the end of the century, and most of the people who'll work with it aren't born yet.</figcaption></figure>
   <p class="end">Step back far enough and everything changes. That's usually where my talks end up.</p>
 </div></section>
 

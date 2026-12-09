@@ -20,6 +20,13 @@
 - Markus had the idea and directed it like a film character: what she sounds like, what she knows, what she won't say. He did not write the code; the engineering came from the team at Impact AI.
 - It started when ESA's Ian Carnelli suggested a documentary and Markus answered: "Hey, anyone can make a documentary. Let's do something proper."
 
+## CERN and Mindcollider
+
+- CERN builds machines to answer questions like where we come from and what happened at the big bang. The technology usually doesn't exist yet, so it has to be invented first.
+- Its planned next collider (FCC) would run until about the end of the century. Most of the people who will work with it are not born yet, and the project still has to be managed today. Markus has advised CERN on FCC communication since 2020.
+- Mindcollider (Terra Mater Studios) brings people from companies and institutions to science hubs like CERN and ESA to learn how they solve complex problems, and to take that thinking back into their own organisations. Sessions are held at IdeaSquare, CERN.
+- Video: "What is Mindcollider", Markus at CERN: https://markusmooslechner.com/img/mindcollider-cern.mp4
+
 ## Keynotes
 
 - Ask the spacecraft: how Hera learned to answer anyone's questions, and why an AI people want to talk to is about the story, not the model. For tech and AI conferences and innovation days.
