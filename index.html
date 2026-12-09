@@ -504,10 +504,33 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
 
 <footer><div class="wrap">
   <div>Markus Mooslechner, Vienna, Austria · talks@markusmooslechner.com</div>
-  <div><a href="https://www.linkedin.com/in/markus-mooslechner-87878085/" target="_blank" rel="noopener">LinkedIn</a> · <a href="impressum.html">Impressum</a> · No cookies, no tracking. · Some photos: Pavel Sepi, Microsoft</div>
+  <div><a href="https://www.linkedin.com/in/markus-mooslechner-87878085/" target="_blank" rel="noopener">LinkedIn</a> · <a href="impressum.html">Impressum</a> · No cookies. Anonymous visit counts. · Some photos: Pavel Sepi, Microsoft</div>
 </div></footer>
 <script>
 (()=>{const n=document.querySelector('nav.top');const f=()=>n.classList.toggle('solid',scrollY>40);f();addEventListener('scroll',f,{passive:true})})();
 </script>
+<script>
+/* Visit stats: GoatCounter, no cookies, no personal data. Events below say what people do on the page. */
+window.goatcounter={no_onload:false};
+(()=>{
+  const ev=(name,title)=>{const go=()=>window.goatcounter&&window.goatcounter.count&&window.goatcounter.count({path:name,title:title||name,event:true});window.goatcounter&&window.goatcounter.count?go():addEventListener('load',go,{once:true})};
+  const once=new Set();const evOnce=(k,t)=>{if(once.has(k))return;once.add(k);ev(k,t)};
+  const vname=v=>(v.getAttribute('src')||'').replace(/^img\//,'').replace(/\.mp4.*$/,'');
+  document.querySelectorAll('video').forEach(v=>{
+    v.addEventListener('play',()=>evOnce('video-play/'+vname(v),'Video played: '+vname(v)));
+    v.addEventListener('timeupdate',()=>{if(v.duration&&v.currentTime/v.duration>0.75)evOnce('video-75/'+vname(v),'Video watched 75%: '+vname(v))});
+  });
+  document.addEventListener('click',e=>{
+    const a=e.target.closest('a');if(!a)return;const h=a.getAttribute('href')||'';
+    if(h.startsWith('mailto:')){const where=a.closest('header')?'hero':a.closest('#book')?'book-section':a.closest('footer')?'footer':'other';ev('booking-click/'+where,'Book a keynote clicked ('+where+')');return}
+    if(/^https?:/.test(h)){try{ev('out/'+new URL(h).hostname.replace(/^www\./,''),'Outbound: '+new URL(h).hostname)}catch(_){} }
+  });
+  document.addEventListener('copy',()=>{const t=String(getSelection());if(t.includes('@markusmooslechner.com'))evOnce('booking-copy-email','Email address copied')});
+  const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){evOnce('seen/'+x.target.id,'Section seen: '+x.target.id);io.unobserve(x.target)}}),{threshold:0.35});
+  ['hera','cern','talks','about','book'].forEach(id=>{const el=document.getElementById(id);el&&io.observe(el)});
+  setTimeout(()=>{if(document.visibilityState==='visible')evOnce('engaged-60s','Stayed 60 seconds')},60000);
+})();
+</script>
+<script data-goatcounter="https://markusmooslechner.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
