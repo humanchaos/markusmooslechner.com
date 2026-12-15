@@ -97,6 +97,11 @@ nav.top .cta:hover{background:#fff;color:#111}
 .keynote{margin-top:16px}
 .keynote video{width:100%;aspect-ratio:16/9;display:block;background:#000}
 .keynote figcaption{margin-top:10px;font-size:13px;color:var(--mute)}
+.stagevids{display:grid;grid-template-columns:3.16fr 1fr;gap:16px;align-items:start;margin-top:16px}
+.stagevids .keynote{margin-top:0;min-width:0}
+.stagevids .portrait{min-width:0}
+.stagevids .portrait video{width:100%;aspect-ratio:9/16;display:block;background:#000;object-fit:cover}
+.stagevids .portrait figcaption{margin-top:10px;font-size:13px;color:var(--mute)}
 .wide,.row3 figure{position:relative}
 .wide img{width:100%;aspect-ratio:21/9;object-fit:cover}
 .wide span,.row3 span{position:absolute;left:14px;bottom:12px;font-size:13px;color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.7)}
@@ -148,6 +153,8 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
   .story,.talks,.more,.about{padding:76px 0}
   .story .wrap,.about .wrap{grid-template-columns:1fr;gap:44px}
   .vids{grid-template-columns:minmax(0,280px)}
+  .stagevids{grid-template-columns:1fr}
+  .stagevids .portrait{max-width:280px}
   .vid.small{display:none}
   .tlist li,.m{grid-template-columns:1fr;gap:10px;padding:26px 0}
   .tlist dl{grid-template-columns:1fr;gap:4px}
@@ -387,7 +394,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
     <p class="q">“Hey, anyone can make a documentary. Let's do something proper.”<span>Me, to Ian Carnelli at ESA, where Hera started</span></p>
     <div class="txt">
       <p>She is flying next to the asteroid NASA hit on purpose in 2022. Someone always had to translate a space mission for us. Now you can talk to the mission directly, at hera.esa.int. Thousands of people have, and so has an astronaut on the ISS.</p>
-      <p><strong>I coded none of it.</strong> I had the idea and led the build, the way you direct a film: what she sounds like, what she knows, what she won't say. The engineering came from the team at Impact AI.</p>
+      <p><strong>I coded none of it.</strong> I had the idea and led the build, the way you direct a film: what she sounds like, what she knows, what she won't say. It's a Terra Mater Studios project with ESA, and the engineering came from the team at Impact AI.</p>
       <p>I use a lot of AI to do this kind of thing. Not because it's magic, but because it makes us better at what we do.</p>
     </div>
   </div>
@@ -410,7 +417,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
     <div class="txt">
       <p>CERN asks some of the biggest questions we have. Where do we come from? What happened after the big bang? Maybe even before it? To find out, they build machines nobody can buy off the shelf, so they invent the technology first.</p>
       <p>I've been working with CERN on its next collider, the FCC, since 2020, and I kept asking myself what their secret sauce is. There's some weird process going on there, and at the end of it you get Nobel prizes. And solutions.</p>
-      <p><strong>So we started Mindcollider.</strong> We bring people from companies and institutions to CERN and ESA to listen to the folks who work there, and take some of that thinking back home.</p>
+      <p><strong>So we started Mindcollider at Terra Mater Studios.</strong> We bring people from companies and institutions to CERN and ESA to listen to the folks who work there, and take some of that thinking back home.</p>
     </div>
   </div>
   <div class="cmedia">
@@ -433,7 +440,10 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
     <figure><img src="img/talk-vienna.jpg" alt="Markus hosting Austria's national reading day" loading="lazy"><span>Hosting Austria's national reading day</span></figure>
     <figure><img src="img/esa-berlin-interview.jpg" alt="Markus giving a camera interview at ESA's Hera event in Berlin" loading="lazy"><span>Interview, ESA, Berlin</span></figure>
   </div>
-  <figure class="keynote"><video src="img/cimix-keynote.mp4" poster="img/cimix-keynote-poster.jpg" controls playsinline preload="none"></video><figcaption>Keynote at CIMIX, Vienna, January 2024. Nine months before Hera launched.</figcaption></figure>
+  <div class="stagevids">
+    <figure class="keynote"><video src="img/cimix-keynote.mp4" poster="img/cimix-keynote-poster.jpg" controls playsinline preload="none"></video><figcaption>Keynote at CIMIX, Vienna, January 2024. Nine months before Hera launched.</figcaption></figure>
+    <figure class="portrait"><video src="img/ars-electronica-hera.mp4" poster="img/ars-electronica-hera-poster.jpg" controls playsinline preload="none"></video><figcaption>Asking Hera live at Ars Electronica, Linz, September 2026.</figcaption></figure>
+  </div>
 </div></section>
 
 <section class="talks" id="talks"><div class="wrap">
