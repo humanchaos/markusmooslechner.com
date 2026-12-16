@@ -141,7 +141,12 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
 @media (max-width:860px){
   body{font-size:17px}
   .wrap{padding:0 20px}
-  nav.top ul li:not(:last-child){display:none}
+  nav.top ul{gap:18px;font-size:15px}
+  nav.top ul li{display:none}
+  nav.top ul li.mob{display:block}
+  nav.top .name{font-size:16px}
+  nav.top .cta{padding:8px 14px}
+  nav.top .cta .long{display:none}
   .hero{height:92vh}
   .hero>img{object-position:58% 20%}
   .hero::after{background:linear-gradient(0deg,rgba(18,19,21,.96) 32%,rgba(18,19,21,.2) 75%),linear-gradient(180deg,rgba(18,19,21,.95) 0%,rgba(18,19,21,.6) 14%,rgba(18,19,21,0) 30%)}
@@ -354,9 +359,9 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
   <ul>
     <li><a href="#hera">Hera</a></li>
     <li><a href="#cern">CERN</a></li>
-    <li><a href="#talks">Talks</a></li>
+    <li class="mob"><a href="#talks">Talks</a></li>
     <li><a href="#about">About</a></li>
-    <li><a class="cta" href="#book">Book a keynote</a></li>
+    <li class="mob"><a class="cta" href="#book">Book<span class="long"> a keynote</span></a></li>
   </ul>
 </div></nav>
 
@@ -410,6 +415,16 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
   </div>
 </div></section>
 
+<section class="talks" id="talks"><div class="wrap">
+  <h2>Things that are hard to care about in a world that plans in quarters.</h2>
+  <ul class="tlist">
+    <li><h3>Ask the spacecraft</h3><div><p>How a spacecraft 400 million kilometres away learned to answer anyone's questions. Thousands of people have chatted with Hera, including an astronaut on the ISS. I'll show you why I directed her like a film character, not a chatbot, and what she refuses to say.</p><dl><dt>For</dt><dd>Tech and AI conferences, innovation days.</dd><dt>You leave with</dt><dd>Why people actually want to talk to an AI. Spoiler: it's not the model, it's the story.</dd></dl></div></li>
+    <li><h3>Making far away feel close</h3><div><p>A collider at CERN that would run until about 2100. An asteroid that probably won't hit us. We're pretty bad at caring about things like that, and I've spent the last years trying to change it.</p><dl><dt>For</dt><dd>Leadership meetings, strategy offsites, science institutions.</dd><dt>You leave with</dt><dd>A way to make a long-term project feel like it's happening right now.</dd></dl></div></li>
+    <li><h3>No god in the machine</h3><div><p>We like to imagine AI as a god in the machine, smarter than us and after our jobs. I don't think we should be afraid of it. It's a pretty unique chance to get better at what we do. And if we don't take it, then yes, AI will replace us.</p><dl><dt>For</dt><dd>Media, broadcasters, agencies, anyone who has to say yes or no to AI.</dd><dt>You leave with</dt><dd>Why the interesting part is people and AI together, from someone who uses it every day and isn't selling it.</dd></dl></div></li>
+  </ul>
+  <p class="end">Step back far enough and everything changes. That's usually where my talks end up.</p>
+</div></section>
+
 <section class="story cern" id="cern"><div class="wrap">
   <div>
     <h2>At CERN, they're building a machine for people who aren't born yet.</h2>
@@ -446,15 +461,6 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
   </div>
 </div></section>
 
-<section class="talks" id="talks"><div class="wrap">
-  <h2>Things that are hard to care about in a world that plans in quarters.</h2>
-  <ul class="tlist">
-    <li><h3>Ask the spacecraft</h3><div><p>How a spacecraft 400 million kilometres away learned to answer anyone's questions. Thousands of people have chatted with Hera, including an astronaut on the ISS. I'll show you why I directed her like a film character, not a chatbot, and what she refuses to say.</p><dl><dt>For</dt><dd>Tech and AI conferences, innovation days.</dd><dt>You leave with</dt><dd>Why people actually want to talk to an AI. Spoiler: it's not the model, it's the story.</dd></dl></div></li>
-    <li><h3>Making far away feel close</h3><div><p>A collider at CERN that would run until about 2100. An asteroid that probably won't hit us. We're pretty bad at caring about things like that, and I've spent the last years trying to change it.</p><dl><dt>For</dt><dd>Leadership meetings, strategy offsites, science institutions.</dd><dt>You leave with</dt><dd>A way to make a long-term project feel like it's happening right now.</dd></dl></div></li>
-    <li><h3>No god in the machine</h3><div><p>We like to imagine AI as a god in the machine, smarter than us and after our jobs. I don't think we should be afraid of it. It's a pretty unique chance to get better at what we do. And if we don't take it, then yes, AI will replace us.</p><dl><dt>For</dt><dd>Media, broadcasters, agencies, anyone who has to say yes or no to AI.</dd><dt>You leave with</dt><dd>Why the interesting part is people and AI together, from someone who uses it every day and isn't selling it.</dd></dl></div></li>
-  </ul>
-  <p class="end">Step back far enough and everything changes. That's usually where my talks end up.</p>
-</div></section>
 
 <section class="quote"><div class="wrap">
   <blockquote>
