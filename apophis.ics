@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Markus Mooslechner//Apophis 2029//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:apophis-flyby-20290413@markusmooslechner.com
+DTSTAMP:20261216T120000Z
+DTSTART:20290413T210000Z
+DTEND:20290413T223000Z
+SUMMARY:Look up: asteroid Apophis flies past Earth
+DESCRIPTION:Friday 13 April 2029. Asteroid Apophis (about 375 m across) pas
+ ses Earth closer than our TV and weather satellites: about 32\,000 km abov
+ e the surface. Closest approach around 21:45 UTC. Visible to the naked eye
+  from Europe\, Africa and parts of Asia as a slowly moving point of light.
+  Get away from city lights. ESA's Ramses spacecraft\, built on Hera\, will
+  be riding along.
+LOCATION:Outside\, somewhere dark
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Apophis passes Earth tomorrow evening
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Apophis: go outside and look up
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
