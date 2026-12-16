@@ -36,8 +36,11 @@ section p{max-width:42ch}
 <details open><summary>Will I see it from home?</summary><p>In much of Europe and Africa and parts of Asia, clear, dark skies could be enough. Look for a faint point moving against the stars. You won’t see a fiery streak.</p><p>The countdown marks the closest approach to Earth. Your best viewing time and direction depend on where you are. Check with a local observatory closer to the flyby, especially if it’s near midnight where you live.</p></details>
 <details><summary>How close is close?</summary><p>Geostationary TV satellites orbit about 35,800 km above Earth. Apophis will pass roughly 4,000 km below that altitude. Apophis will miss us. Earth’s gravity, though, could shift rocks on its surface.</p></details>
 <details><summary>Who gets the best seat?</summary><p>ESA plans to send a spacecraft called Ramses to accompany Apophis. It will compare the asteroid before and after the encounter to find out what Earth’s gravity changed.</p></details>
-<p><a href="https://www.esa.int/articles/ramses-esa-s-mission-to-asteroid-apophis">Read the science at ESA ↗</a></p></aside>
-<footer><span>An independent invitation from Markus Mooslechner</span><a href="https://markusmooslechner.com/#talks">Making far away feel close · Keynotes ↗</a><a href="https://markusmooslechner.com/impressum.html">Impressum</a></footer>
+<p><a href="https://www.esa.int/articles/ramses-esa-s-mission-to-asteroid-apophis">Read the science at ESA ↗</a></p><h2 style="margin-top:64px">Where will you be?</h2>
+<p>I’d love to know where you’re planning to watch. A city or region is plenty. If you’d like to introduce yourself, add your first name.</p>
+<a class="btn" id="hello" href="mailto:talks@markusmooslechner.com?subject=See%20you%20outside%20%7C%20Apophis%202029">Tell Markus by email ↗</a>
+<p style="font-size:15px">Optional. Your email app opens a draft. I’ll only see your address and message if you send it.</p></aside>
+<footer><span>An independent invitation from Markus Mooslechner</span><a href="https://markusmooslechner.com/#talks">Making far away feel close · Keynotes ↗</a><a href="https://markusmooslechner.com/impressum.html">Impressum · Anonymous visit and interaction counts</a></footer>
 <dialog id="calendarBox"><form method="dialog"><button aria-label="Close">×</button></form><h2>Save the date</h2><p>Friday, 13 April 2029. 21:00 to 22:30 UTC. This covers the close approach. Check local viewing times separately.</p><a id="google" class="btn" target="_blank" rel="noopener">Google Calendar ↗</a><a id="ics" download="See-you-outside.ics" class="btn">Apple / Outlook (.ics) ↓</a></dialog>
 <dialog id="invite"><form method="dialog"><button aria-label="Close">×</button></form><h2>Invite someone</h2><p>Make it yours before you send it.</p><textarea aria-label="Invitation" rows="7">Are you free on Friday, 13 April 2029? An asteroid is passing Earth and I’d like to watch it with you. If it’s cloudy, we’ll go for a walk anyway.</textarea><button id="copy">Copy invitation</button><button id="send" hidden>Share</button></dialog>
 <script>
@@ -61,7 +64,37 @@ const title='See you outside. Watch Apophis',note='Check your local sky guide fo
 if(url)$('textarea').value+='\n\n'+url
 $('#google').href='https://calendar.google.com/calendar/render?'+new URLSearchParams({action:'TEMPLATE',text:title,dates:'20290413T210000Z/20290413T223000Z',details:note+' '+url})
 $('#ics').href='https://markusmooslechner.com/apophis.ics'
-$('#copy').onclick=async()=>{let a=$('textarea');a.select();try{await navigator.clipboard.writeText(a.value);$('#copy').textContent='Copied'}catch{$('#copy').textContent='Use Ctrl/Cmd + C'}}
+$('#copy').onclick=async()=>{let a=$('textarea');a.select();try{await navigator.clipboard.writeText(a.value);$('#copy').textContent='Copied';track('invite-copied')}catch{$('#copy').textContent='Use Ctrl/Cmd + C'}}
 $('textarea').oninput=()=>$('#copy').textContent='Copy invitation'
-if(navigator.share){$('#send').removeAttribute('hidden');$('#send').onclick=()=>navigator.share({text:$('textarea').value}).catch(()=>{})}
-</script></html>
+if(navigator.share){$('#send').removeAttribute('hidden');$('#send').onclick=()=>navigator.share({text:$('textarea').value}).then(()=>track('share-returned')).catch(()=>{})}
+</script><script>
+const pending=[]
+function track(action){
+ if(!window.goatcounter?.count){pending.push(action);return}
+ try{window.goatcounter.count({path:'outside-'+action,title:'Outside · '+action.replaceAll('-',' '),event:true})}catch{}
+}
+function startStats(){
+ try{window.goatcounter.count()}catch{}
+ if(window.goatcounter?.count)pending.splice(0).forEach(track)
+}
+window.goatcounter={no_onload:true}
+const actions={
+ 'section button:first-of-type':'calendar-open',
+ 'section button:last-of-type':'invite-open',
+ '#google':'google-calendar-click',
+ '#ics':'ics-click',
+ 'header a:last-child':'guide-click',
+ 'aside p a':'esa-click',
+ '#hello':'email-click',
+ 'footer a:first-of-type':'keynotes-click'
+}
+for(const [selector,action] of Object.entries(actions)){
+ document.querySelector(selector)?.addEventListener('click',()=>track(action))
+}
+document.querySelectorAll('details').forEach((el,i)=>{
+ const topic=['visibility','distance','ramses'][i]
+ el.querySelector('summary').addEventListener('click',()=>track(topic+(el.open?'-close':'-open')))
+})
+</script>
+<script data-goatcounter="https://markusmooslechner.goatcounter.com/count" async src="https://gc.zgo.at/count.js" onload="startStats()"></script>
+</html>
