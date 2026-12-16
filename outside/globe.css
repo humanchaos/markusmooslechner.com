@@ -1,0 +1,20 @@
+#world{position:relative;background:radial-gradient(ellipse at 29% 50%,#132748,transparent 55%),#060d1b;display:grid;grid-template-columns:1.15fr 1fr;align-items:center;gap:4vw;padding:5vw 7vw;border-bottom:1px solid #293953}
+#world canvas{position:static;width:100%;height:auto;aspect-ratio:1;cursor:grab;touch-action:pan-y;display:block}
+#world canvas:active{cursor:grabbing}
+#world h2{margin-top:16px;font-size:clamp(36px,4.7vw,72px)}
+#world p{margin:14px 0}
+#world label{display:block;font-weight:bold;margin:22px 0 6px}
+#world input{box-sizing:border-box;width:100%;padding:14px 16px;font:18px Hanken,Arial,sans-serif;border:1px solid #7790ac;border-radius:9px;color:white;background:#12213a}
+#world input::placeholder{color:#bccce1}
+#matches{max-height:210px;overflow:auto}
+#matches button{display:block;text-align:left;width:100%;background:#213453;color:white;border:0;border-radius:0;margin:2px 0;padding:12px}
+#matches button:hover,#matches button:focus{background:#405f87}
+#world .fine{font-size:14px}
+#world .controls{text-align:center}
+#world .controls button,#world #places button,#world #bring{font:inherit;background:transparent;color:inherit;padding:5px 10px;border:1px solid #7487a2;font-size:15px}
+#world #bring{border:none;text-decoration:underline}
+#pins{color:#ffcb88}
+#world .sources{font-size:12px;color:#a6bad2}
+#world .stage{min-width:0}
+#world #request{font-size:15px}
+@media(max-width:740px){#world{display:flex;flex-direction:column;padding:45px 7vw;gap:14px}#world .stage{width:min(100%,360px)}#world .copy{display:contents}#world .intro{order:-1}#world .picker{width:100%}}

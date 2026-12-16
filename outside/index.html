@@ -33,10 +33,10 @@ section p{max-width:42ch}
 #invite p{margin:10px 0}
 #invite{max-height:92dvh;overflow:auto}
 @media(max-width:720px){.band{grid-template-columns:1fr;gap:12px}#invite{padding:20px}}
-</style>
+</style><link rel="stylesheet" href="globe.css"><script defer src="globe.js"></script>
 <main><canvas aria-hidden="true"></canvas>
 <svg viewBox="0 0 1000 800" preserveAspectRatio="none" aria-hidden="true"><path d="M-50 910 Q735 780 1050 5" stroke="#ffdfae" stroke-opacity=".48" fill="none"/><path d="M-50 940 Q710 578 1150 784 V990 H-50Z" fill="#080e1c" stroke="#ffd19b"/></svg>
-<header><a href="https://markusmooslechner.com/"><b>Markus Mooslechner</b></a><a href="#watch">Viewing guide ↓</a></header>
+<header><a href="https://markusmooslechner.com/"><b>Markus Mooslechner</b></a><a href="#world">Community globe ↓</a><a href="#watch">Viewing guide ↓</a></header>
 <section><small>Friday &nbsp; / &nbsp; 13 April 2029</small>
 <h1>SEE YOU<br>OUTSIDE<i>.</i></h1>
 <small id="estimate">Until closest approach · approx. 21:45 UTC</small>
@@ -62,6 +62,21 @@ addEventListener('message',e=>{
 <p class="fine">Look for a confirmation link in your inbox. I use Brevo to send the letters. <a href="/impressum.html#letters">Privacy</a> · <a data-action="rss" href="letters.xml">RSS feed</a></p>
 <details><summary>Only interested in the flyby?</summary><p class="fine"><a data-action="reminder-request" href="mailto:talks@markusmooslechner.com?subject=Outside%20%7C%20Apophis%20reminder%20only&amp;body=Please%20ask%20me%20to%20confirm%20one%20email%20reminder%20the%20week%20before%20the%20April%202029%20flyby.%20No%20monthly%20letters.">Just one email the week before Apophis ↗</a>. This opens a separate email draft. Send it and reply to my confirmation to get the reminder only.</p></details>
 </div></div>
+<div id="world" hidden>
+<div class="stage"><canvas id="earth" width="900" height="900" aria-label="Globe with Vienna as host city. Drag horizontally or use the controls below."></canvas>
+<div class="controls"><button id="west" aria-label="Turn west">←</button><button id="home">Vienna · Host</button><button id="east" aria-label="Turn east">→</button></div></div>
+<div class="copy"><div class="intro"><small>13 April 2029 &nbsp; / &nbsp; Community globe</small>
+<h2>Where will you be?</h2>
+<p>I’m starting in Vienna. Pick a city and see where you’ll be standing on the same planet that night.</p></div>
+<div class="picker"><div id="pins"></div><div id="places"></div>
+<label for="lookup">Find your city or a nearby town</label>
+<input type="search" id="lookup" autocomplete="off" placeholder="Try Vienna, Nairobi or Tokyo" maxlength="70">
+<div id="matches"></div><div id="status" role="status" class="fine"></div>
+<div id="chosen" hidden><p id="preview"></p><a class="btn" id="request">Request a public light ↗</a><button id="bring">Invite a friend</button></div>
+<p class="fine">Your preview is private. To join, send the email draft. I’ll review it before adding a light. Only your city and country appear. Each city gets one light.</p>
+<p class="fine">No email app? Send your city and permission to publish it to talks@markusmooslechner.com. Check the <a href="#watch">viewing guide</a> for visibility.</p>
+<div class="sources">Land · <a href="https://www.naturalearthdata.com/">Natural Earth</a> / City centres · <a href="https://www.geonames.org/">GeoNames</a>, rounded · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></div>
+</div></div></div>
 <div id="today" class="band"><div><small>99942 &nbsp; / &nbsp; Daily orbit check</small><h2>Where is Apophis today?</h2></div>
 <div><b id="distance"></b><div id="change"></div><p class="fine"><span id="epoch"></span>Predicted distance from Earth’s centre at 00:00 UTC. <a href="https://ssd.jpl.nasa.gov/horizons/" data-action="horizons">NASA/JPL Horizons ↗</a></p></div></div>
 <article id="letter"><div><small>Letter 01 &nbsp; / &nbsp; December 2026</small><h2>Who would you like to stand next to?</h2></div><div><p>I can tell you where an asteroid will be on a Friday night in 2029. I have absolutely no idea where I’ll be.</p>
@@ -73,10 +88,7 @@ addEventListener('message',e=>{
 <details open><summary>Will I see it from home?</summary><p>In much of Europe and Africa and parts of Asia, clear, dark skies could be enough. Look for a faint point moving against the stars. You won’t see a fiery streak.</p><p>The countdown marks the closest approach to Earth. Your best viewing time and direction depend on where you are. Check with a local observatory closer to the flyby, especially if it’s near midnight where you live.</p></details>
 <details><summary>How close is close?</summary><p>Geostationary TV satellites orbit about 35,800 km above Earth. Apophis will pass roughly 4,000 km below that altitude. Apophis will miss us. Earth’s gravity, though, could shift rocks on its surface.</p></details>
 <details><summary>Who gets the best seat?</summary><p>ESA plans to send a spacecraft called Ramses to accompany Apophis. It will compare the asteroid before and after the encounter to find out what Earth’s gravity changed.</p></details>
-<p><a href="https://www.esa.int/articles/ramses-esa-s-mission-to-asteroid-apophis">Read the science at ESA ↗</a></p><h2 style="margin-top:64px">Where will you be?</h2>
-<p>I’d love to know where you’re planning to watch. A city or region is plenty. If you’d like to introduce yourself, add your first name.</p>
-<a class="btn" id="hello" href="mailto:talks@markusmooslechner.com?subject=See%20you%20outside%20%7C%20Apophis%202029">Tell Markus by email ↗</a>
-<p style="font-size:15px">Optional. Your email app opens a draft. I’ll only see your address and message if you send it.</p></aside>
+<p><a href="https://www.esa.int/articles/ramses-esa-s-mission-to-asteroid-apophis">Read the science at ESA ↗</a></p><a href="#world">Find your city on the globe ↑</a></aside>
 <footer><span>An independent invitation from Markus Mooslechner</span><a href="https://markusmooslechner.com/#talks">Making far away feel close · Keynotes ↗</a><a href="https://markusmooslechner.com/impressum.html">Impressum · Anonymous visit and interaction counts</a></footer>
 <dialog id="calendarBox"><form method="dialog"><button aria-label="Close">×</button></form><h2>Save the date</h2><p>Friday, 13 April 2029. 21:00 to 22:30 UTC. This covers the close approach. Check local viewing times separately.</p><a id="google" class="btn" target="_blank" rel="noopener">Google Calendar ↗</a><a id="ics" download="See-you-outside.ics" class="btn">Apple / Outlook (.ics) ↓</a></dialog>
 <dialog id="invite"><form method="dialog"><button aria-label="Close">×</button></form><h2>Invite someone</h2><p>Add a place if you like. It stays on this device until you share.</p><label>City or region (optional)<input id="city" maxlength="64" autocomplete="off" placeholder="Vienna"></label><p id="place"></p><textarea aria-label="Invitation" rows="7">Are you free on Friday, 13 April 2029? An asteroid is passing Earth and I’d like to watch it with you. If it’s cloudy, we’ll go for a walk anyway.</textarea><button id="copy">Copy invitation</button><button id="send" hidden>Share</button><button id="card">Save invitation card ↓</button><p style="font-size:14px">The card uses the city and a fixed invitation. Your edited message is for copying or sharing.</p></dialog>
@@ -152,6 +164,7 @@ fetch('range.json').then(r=>r.json()).then(data=>{
  updateRange();setInterval(updateRange,60000)
 }).catch(()=>{$('#today').hidden=true})
 const actions={
+ 'header a[href="#world"]':'globe-open',
  '#letterlink':'letter-link',
  'section button:first-of-type':'calendar-open',
  'section button:last-of-type':'invite-open',
@@ -165,7 +178,7 @@ const actions={
 for(const [selector,action] of Object.entries(actions)){
  document.querySelector(selector)?.addEventListener('click',()=>track(action))
 }
-document.querySelectorAll('details').forEach((el,i)=>{
+document.querySelectorAll('#watch details').forEach((el,i)=>{
  const topic=['visibility','distance','ramses'][i]
  el.querySelector('summary').addEventListener('click',()=>track(topic+(el.open?'-close':'-open')))
 })
