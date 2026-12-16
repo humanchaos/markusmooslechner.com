@@ -50,11 +50,17 @@ section p{max-width:42ch}
 <div><small>See you outside. &nbsp; / &nbsp; Monthly</small><h2>Letters from a small planet.</h2>
 <p>Once a month I’ll send you a story from my work in science and film, a question I can’t shake and a reason to go outside that night.</p>
 <a href="#letter" data-action="read-01">Read the first letter ↓</a></div>
-<div><strong>Which would you like?</strong>
-<p><a class="btn" data-action="letter-request" href="mailto:talks@markusmooslechner.com?subject=Outside%20%7C%20Monthly%20letter&amp;body=Please%20send%20me%20a%20confirmation%20request%20for%20the%20monthly%20Letters%20from%20a%20small%20planet%20by%20Markus%20Mooslechner.">Request monthly letters ↗</a></p>
-<a data-action="reminder-request" href="mailto:talks@markusmooslechner.com?subject=Outside%20%7C%20Apophis%20reminder%20only&amp;body=Please%20ask%20me%20to%20confirm%20one%20email%20reminder%20the%20week%20before%20the%20April%202029%20flyby.%20No%20monthly%20letters.">Just one email the week before Apophis ↗</a>
-<p class="fine">Both links open an email draft. Send it to request an invitation. You’re only on the list after you reply to my confirmation email. Unsubscribe by replying “stop”. <a href="/impressum.html#letters">Privacy</a></p>
-<details><summary>No email app? Prefer RSS?</summary><p class="fine">Write to talks@markusmooslechner.com with “Monthly letter” or “Apophis reminder only” in the subject. Or copy the <a data-action="rss" href="letters.xml">RSS feed link</a> into your feed reader.</p></details>
+<div><script>
+addEventListener('message',e=>{
+ const frame=document.getElementById('monthly')
+ if(!frame||e.origin!==location.origin||e.source!==frame.contentWindow||!e.data)return
+ const {kind,height}=e.data
+ if(kind==='resize'&&Number.isFinite(height))frame.style.height=Math.min(900,Math.max(100,height))+'px'
+ if(['submitted','success','error'].includes(kind)&&document.readyState!=='loading')track('brevo-'+kind)
+})
+</script><iframe title="Subscribe to Letters from a small planet" id="monthly" src="signup.html" style="border:0;width:100%;height:240px;display:block"></iframe>
+<p class="fine">Look for a confirmation link in your inbox. I use Brevo to send the letters. <a href="/impressum.html#letters">Privacy</a> · <a data-action="rss" href="letters.xml">RSS feed</a></p>
+<details><summary>Only interested in the flyby?</summary><p class="fine"><a data-action="reminder-request" href="mailto:talks@markusmooslechner.com?subject=Outside%20%7C%20Apophis%20reminder%20only&amp;body=Please%20ask%20me%20to%20confirm%20one%20email%20reminder%20the%20week%20before%20the%20April%202029%20flyby.%20No%20monthly%20letters.">Just one email the week before Apophis ↗</a>. This opens a separate email draft. Send it and reply to my confirmation to get the reminder only.</p></details>
 </div></div>
 <div id="today" class="band"><div><small>99942 &nbsp; / &nbsp; Daily orbit check</small><h2>Where is Apophis today?</h2></div>
 <div><b id="distance"></b><div id="change"></div><p class="fine"><span id="epoch"></span>Predicted distance from Earth’s centre at 00:00 UTC. <a href="https://ssd.jpl.nasa.gov/horizons/" data-action="horizons">NASA/JPL Horizons ↗</a></p></div></div>
