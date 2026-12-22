@@ -57,6 +57,10 @@ nav.top .cta:hover{background:#fff;color:#111}
 .hero .cap{position:absolute;z-index:2;right:40px;bottom:28px;font-size:13px;color:var(--mute)}
 .names{border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .names ul{list-style:none;display:flex;justify-content:flex-start;flex-wrap:wrap;gap:14px 44px;padding:30px 0;font-size:14px;color:var(--mute);letter-spacing:.06em;text-transform:uppercase}
+.reel{padding:90px 0 0}
+.reel video{width:100%;aspect-ratio:16/9;display:block;background:#000}
+.reel .cap{margin-top:10px;font-size:14px;color:var(--mute)}
+#reel{scroll-margin-top:0}
 .quote{padding:110px 0 0}
 .quote blockquote{max-width:900px}
 .quote p{font-size:clamp(24px,2.6vw,36px);line-height:1.35;font-weight:300;color:#e4e5e7;letter-spacing:-.01em}
@@ -136,6 +140,21 @@ nav.top .cta:hover{background:#fff;color:#111}
 .book p{color:var(--mute);margin:28px auto 0;max-width:46ch}
 .book p.base{margin-top:14px;font-size:15px}
 .book p.base a{color:var(--soft);text-underline-offset:3px}
+.book .or{margin-top:64px;color:var(--soft);font-size:19px}
+.bform{max-width:640px;margin:28px auto 0;text-align:left;display:grid;gap:22px}
+.bform label{display:block;font-size:15px;color:var(--soft);margin-bottom:8px}
+.bform label .n{color:var(--mute);margin-right:8px}
+.bform input,.bform select,.bform textarea{width:100%;background:var(--bg2);color:var(--fg);border:1px solid var(--line);border-radius:0;padding:14px 16px;font:inherit;font-size:17px}
+.bform select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--mute) 50%),linear-gradient(135deg,var(--mute) 50%,transparent 50%);background-position:calc(100% - 22px) 50%,calc(100% - 16px) 50%;background-size:6px 6px;background-repeat:no-repeat;padding-right:44px}
+.bform textarea{min-height:110px;resize:vertical}
+.bform input:focus,.bform select:focus,.bform textarea:focus{outline:none;border-color:#fff}
+.bform .two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.bform .send{display:flex;align-items:center;gap:20px;flex-wrap:wrap;margin-top:6px}
+.bform button{border:0;cursor:pointer;font:inherit;font-weight:600;font-size:16px}
+.bform .hint{font-size:14px;color:var(--mute)}
+.bform .done{display:none;font-size:15px;color:var(--mute)}
+.bform .done.on{display:block}
+.bform .done button{background:none;color:var(--soft);text-decoration:underline;text-underline-offset:3px;padding:0;font-size:15px;font-weight:400}
 footer{border-top:1px solid var(--line);padding:34px 0;font-size:14px;color:#8a8d93}
 footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
 @media (max-width:860px){
@@ -154,6 +173,8 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
   .hero h1{font-size:44px}
   .hero .cap{display:none}
   .names ul{justify-content:flex-start;gap:10px 22px;padding:22px 0;font-size:12.5px}
+  .reel{padding:44px 0 0}
+  #reel{scroll-margin-top:28px}
   .quote{padding:64px 0 0}
   .story,.talks,.more,.about{padding:76px 0}
   .story .wrap,.about .wrap{grid-template-columns:1fr;gap:44px}
@@ -176,6 +197,8 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
   .try .wrap{flex-direction:column;align-items:flex-start;padding-top:60px;padding-bottom:60px}
   .book{padding:100px 0}
   .book .mail{font-size:22px}
+  .book .or{margin-top:48px}
+  .bform .two{grid-template-columns:1fr}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
@@ -374,7 +397,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
     <p>Keynotes on making big, far-away, long-term things feel close. In English and German.</p>
     <div class="btns">
       <a class="btn" href="mailto:talks@markusmooslechner.com?subject=Keynote%20request">Book a keynote</a>
-      <a class="btn ghost" href="#hera">Watch Hera live</a>
+      <a class="btn ghost" href="#reel">Watch the showreel</a>
     </div>
   </div>
   <div class="cap">Microsoft AI Tour</div>
@@ -385,6 +408,11 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
     <li>Microsoft Ignite</li><li>Microsoft AI Tour</li><li>ESA</li><li>CERN</li><li>Berlinale</li><li>Content London</li><li>Frankfurt Book Fair</li><li>Ars Electronica</li><li>European Forum Alpbach</li><li>Jung von Matt</li><li>CIMIX</li><li>AFRY</li><li>Caritas</li>
   </ul>
 </div></div>
+
+<section class="reel" id="reel"><div class="wrap">
+  <video src="img/speaker-showreel.mp4" poster="img/speaker-showreel-poster.jpg" controls playsinline preload="none"></video>
+  <p class="cap">Showreel, 1:50</p>
+</div></section>
 
 <section class="quote"><div class="wrap">
   <blockquote>
@@ -518,6 +546,19 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
   <h2>Want me on your stage?</h2>
   <a class="mail" href="mailto:talks@markusmooslechner.com?subject=Keynote%20request">talks@markusmooslechner.com</a>
   <p>Send me the date, the city, who's in the room and how long you'd like me to talk.</p>
+  <p class="or">Or answer five quick questions and I'll get back to you.</p>
+  <form class="bform" id="bform" novalidate>
+    <div><label for="bf-event"><span class="n">1</span>What's the event, and where?</label><input id="bf-event" name="event" placeholder="Name of the event, city" required></div>
+    <div><label for="bf-date"><span class="n">2</span>When?</label><input id="bf-date" name="date" placeholder="Date, or roughly when"></div>
+    <div class="two">
+      <div><label for="bf-room"><span class="n">3</span>Who's in the room?</label><select id="bf-room" name="room"><option value="">Choose one</option><option>Business leaders</option><option>Scientists and researchers</option><option>Media and creative people</option><option>Students or the public</option><option>A mix</option></select></div>
+      <div><label for="bf-size">How many people?</label><select id="bf-size" name="size"><option value="">Choose one</option><option>Under 100</option><option>100 to 500</option><option>500 to 2,000</option><option>More than 2,000</option><option>Online</option></select></div>
+    </div>
+    <div><label for="bf-leave"><span class="n">4</span>What should people leave with?</label><textarea id="bf-leave" name="leave" placeholder="One or two sentences is plenty"></textarea></div>
+    <div><label for="bf-fee"><span class="n">5</span>Is there a speaker fee?</label><select id="bf-fee" name="fee"><option value="">Choose one</option><option>Yes, there's a budget</option><option>Travel and expenses only</option><option>Not sure yet</option></select></div>
+    <div class="send"><button class="btn" type="submit">Send</button><span class="hint">Opens your email, ready to send to talks@markusmooslechner.com</span></div>
+    <p class="done" id="bf-done">No email app opened? <button type="button" id="bf-copy">Copy your answers</button> and send them to talks@markusmooslechner.com.</p>
+  </form>
   <p class="base">Based in Vienna, on stage across Europe, and online. Keynotes in English and German. I also moderate panels and conferences, like <a href="https://www.youtube.com/watch?v=_zwBCDmlvv8&amp;t=4212s" target="_blank" rel="noopener">this one on AI ethics at TU Wien in 2018</a>, with Moshe Vardi and Mark Coeckelbergh.</p>
 </div></section>
 </main>
@@ -555,6 +596,21 @@ setTimeout(()=>window.gcStart(),5000);
   const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){evOnce('seen/'+x.target.id,'Section seen: '+x.target.id);io.unobserve(x.target)}}),{threshold:0.35});
   ['hera','cern','talks','about','book'].forEach(id=>{const el=document.getElementById(id);el&&io.observe(el)});
   setTimeout(()=>{if(document.visibilityState==='visible')evOnce('engaged-60s','Stayed 60 seconds')},60000);
+  /* Booking form: builds an email to talks@, nothing is stored or sent anywhere else. Counts only that it was started and sent, plus the room and fee choice. */
+  const f=document.getElementById('bform');
+  if(f){
+    const slug=t=>(t||'none').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+    f.addEventListener('focusin',()=>evOnce('booking-form-start','Booking form started'));
+    const body=()=>{const v=k=>(f.elements[k].value||'').trim()||'-';
+      return ['Event and city: '+v('event'),'When: '+v('date'),"Who's in the room: "+v('room')+' ('+v('size')+')','What people should leave with: '+v('leave'),'Speaker fee: '+v('fee')].join('\n')};
+    f.addEventListener('submit',e=>{e.preventDefault();
+      const ev1=f.elements.event;if(!ev1.value.trim()){ev1.focus();ev1.setAttribute('aria-invalid','true');return}
+      ev1.removeAttribute('aria-invalid');
+      ev('booking-form-send','Booking form sent');ev('booking-form/room/'+slug(f.elements.room.value),'Form room: '+(f.elements.room.value||'none'));ev('booking-form/fee/'+slug(f.elements.fee.value),'Form fee: '+(f.elements.fee.value||'none'));
+      location.href='mailto:talks@markusmooslechner.com?subject='+encodeURIComponent('Keynote request: '+ev1.value.trim())+'&body='+encodeURIComponent(body().replace(/\n/g,'\r\n'));
+      document.getElementById('bf-done').classList.add('on')});
+    document.getElementById('bf-copy').addEventListener('click',e=>{navigator.clipboard&&navigator.clipboard.writeText(body()).then(()=>{e.target.textContent='Copied'})});
+  }
 })();
 </script>
 <script data-goatcounter="https://markusmooslechner.goatcounter.com/count" async src="https://gc.zgo.at/count.js" onload="gcStart()" onerror="gcStart()"></script>
