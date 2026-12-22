@@ -46,7 +46,7 @@ nav.top ul a{text-decoration:none}
 nav.top ul a:hover{color:#fff}
 nav.top .cta{border:1px solid rgba(255,255,255,.5);padding:10px 18px;color:#fff}
 nav.top .cta:hover{background:#fff;color:#111}
-.hero{position:relative;height:100vh;min-height:640px;max-height:940px;overflow:hidden}
+.hero{position:relative;height:calc(100vh - 116px);min-height:600px;max-height:940px;overflow:hidden}
 .hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 30%}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(18,19,21,.92) 0%,rgba(18,19,21,.7) 38%,rgba(18,19,21,0) 70%),linear-gradient(0deg,rgba(18,19,21,.85),rgba(18,19,21,0) 35%),linear-gradient(180deg,rgba(18,19,21,.92) 0%,rgba(18,19,21,0) 24%)}
 .hero .wrap{position:relative;z-index:2;height:100%;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:96px}
@@ -56,7 +56,11 @@ nav.top .cta:hover{background:#fff;color:#111}
 .hero .btns{display:flex;gap:14px;margin-top:36px;flex-wrap:wrap}
 .hero .cap{position:absolute;z-index:2;right:40px;bottom:28px;font-size:13px;color:var(--mute)}
 .names{border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.names ul{list-style:none;display:flex;justify-content:flex-start;flex-wrap:wrap;gap:14px 44px;padding:30px 0;font-size:14px;color:var(--mute);letter-spacing:.06em;text-transform:uppercase}
+.names .wrap{padding-top:34px;padding-bottom:32px}
+.names .lbl{font-size:13px;color:var(--mute);letter-spacing:.14em;text-transform:uppercase;margin-bottom:16px}
+.names ul{list-style:none;display:flex;justify-content:flex-start;flex-wrap:wrap;text-transform:uppercase}
+.names ul.big{gap:12px 36px;font-size:clamp(18px,1.55vw,22px);font-weight:600;color:var(--fg);letter-spacing:.04em;line-height:1.3}
+.names ul.rest{gap:10px 34px;margin-top:16px;font-size:13.5px;color:var(--mute);letter-spacing:.06em}
 .reel{padding:90px 0 0}
 .reel video{width:100%;aspect-ratio:16/9;display:block;background:#000}
 .reel .frame{position:relative}
@@ -155,13 +159,15 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
   nav.top .name{font-size:16px}
   nav.top .cta{padding:8px 14px}
   nav.top .cta .long{display:none}
-  .hero{height:92vh}
+  .hero{height:calc(100svh - 150px);min-height:560px}
   .hero>img{object-position:58% 20%}
   .hero::after{background:linear-gradient(0deg,rgba(18,19,21,.96) 32%,rgba(18,19,21,.2) 75%),linear-gradient(180deg,rgba(18,19,21,.95) 0%,rgba(18,19,21,.6) 14%,rgba(18,19,21,0) 30%)}
   .hero .wrap{padding-bottom:56px}
   .hero h1{font-size:44px}
   .hero .cap{display:none}
-  .names ul{justify-content:flex-start;gap:10px 22px;padding:22px 0;font-size:12.5px}
+  .names .wrap{padding-top:26px;padding-bottom:24px}
+  .names ul.big{gap:8px 22px;font-size:17px}
+  .names ul.rest{gap:8px 20px;font-size:12px;margin-top:12px}
   .reel{padding:44px 0 0}
   .reel .play{left:14px;bottom:14px;padding:11px 16px;font-size:14px}
   #reel{scroll-margin-top:28px}
@@ -188,6 +194,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
   .book{padding:100px 0}
   .book .mail{font-size:22px}
 }
+@media (min-width:861px) and (max-height:780px){.hero .wrap{padding-bottom:44px}.hero h1{font-size:clamp(44px,4.6vw,60px)}.hero .why{margin-top:4px}.hero p{margin-top:16px}.hero .btns{margin-top:24px}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
 <script type="application/ld+json">
@@ -392,9 +399,9 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
 </header>
 
 <div class="names"><div class="wrap">
-  <ul aria-label="Stages and partners">
-    <li>Microsoft Ignite</li><li>Microsoft AI Tour</li><li>SXSW</li><li>ESA</li><li>CERN</li><li>Berlinale</li><li>Content London</li><li>Frankfurt Book Fair</li><li>Ars Electronica</li><li>European Forum Alpbach</li><li>Jung von Matt</li><li>CIMIX</li><li>AFRY</li><li>Caritas</li>
-  </ul>
+  <p class="lbl" id="names-lbl">Stages and partners</p>
+  <ul class="big" aria-labelledby="names-lbl"><li>Microsoft Ignite</li><li>Microsoft AI Tour</li><li>SXSW</li><li>ESA</li><li>CERN</li><li>Berlinale</li><li>Ars Electronica</li></ul>
+  <ul class="rest" aria-label="Also"><li>Content London</li><li>Frankfurt Book Fair</li><li>European Forum Alpbach</li><li>Jung von Matt</li><li>CIMIX</li><li>AFRY</li><li>Caritas</li></ul>
 </div></div>
 
 <section class="reel" id="reel"><div class="wrap">
