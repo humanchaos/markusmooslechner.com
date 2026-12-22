@@ -59,6 +59,10 @@ nav.top .cta:hover{background:#fff;color:#111}
 .names ul{list-style:none;display:flex;justify-content:flex-start;flex-wrap:wrap;gap:14px 44px;padding:30px 0;font-size:14px;color:var(--mute);letter-spacing:.06em;text-transform:uppercase}
 .reel{padding:90px 0 0}
 .reel video{width:100%;aspect-ratio:16/9;display:block;background:#000}
+.reel .frame{position:relative}
+.reel .play{display:none;position:absolute;left:28px;bottom:28px;align-items:center;gap:12px;border:0;cursor:pointer;font:inherit;font-weight:600;font-size:16px}
+.reel .play.on{display:inline-flex}
+.reel .play svg{width:14px;height:14px;fill:currentColor}
 .reel .cap{margin-top:10px;font-size:14px;color:var(--mute)}
 #reel{scroll-margin-top:0}
 .quote{padding:110px 0 0}
@@ -159,6 +163,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
   .hero .cap{display:none}
   .names ul{justify-content:flex-start;gap:10px 22px;padding:22px 0;font-size:12.5px}
   .reel{padding:44px 0 0}
+  .reel .play{left:14px;bottom:14px;padding:11px 16px;font-size:14px}
   #reel{scroll-margin-top:28px}
   .quote{padding:64px 0 0}
   .story,.talks,.more,.about{padding:76px 0}
@@ -393,7 +398,10 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
 </div></div>
 
 <section class="reel" id="reel"><div class="wrap">
-  <video src="img/speaker-showreel.mp4" poster="img/speaker-showreel-poster.jpg?v=5" controls playsinline preload="none"></video>
+  <div class="frame">
+    <video src="img/speaker-showreel.mp4" poster="img/speaker-showreel-poster.jpg?v=6" controls playsinline preload="none"></video>
+    <button class="btn play" type="button" aria-label="Play the showreel"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M2 1l11 6-11 6z"/></svg>Play showreel</button>
+  </div>
   <p class="cap">Showreel, 1:50</p>
 </div></section>
 
@@ -538,6 +546,12 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
   <div><a href="https://www.linkedin.com/in/markus-mooslechner-87878085/" target="_blank" rel="noopener">LinkedIn</a> · <a href="impressum.html">Impressum</a> · No cookies. Anonymous visit counts. · Some photos: Pavel Sepi, Microsoft</div>
 </div></footer>
 <script>
+/* Showreel: own play button bottom left, so the browser's centre button never covers the face on the cover. Without JS the normal controls stay. */
+(()=>{const v=document.querySelector('#reel video'),b=document.querySelector('#reel .play');if(!v||!b)return;
+  v.controls=false;b.classList.add('on');
+  const go=()=>{b.classList.remove('on');v.controls=true;v.play()};
+  b.addEventListener('click',go);v.addEventListener('click',()=>{if(!v.controls)go()});
+  v.addEventListener('play',()=>{b.classList.remove('on');v.controls=true})})();
 (()=>{const n=document.querySelector('nav.top');const f=()=>n.classList.toggle('solid',scrollY>40);f();addEventListener('scroll',f,{passive:true})})();
 </script>
 <script>
